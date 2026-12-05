@@ -135,7 +135,7 @@ export default function Home() {
     <div className="hero-profile">
       <div className="profile-frame">
         <Image
-          src="/images/profile.jpg"
+          src="/images/profile.JPG"
           alt="Adeyosola Adelaja"
           width={400}
           height={400}
