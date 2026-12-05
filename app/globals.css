@@ -700,3 +700,114 @@ footer {
     height: 210px;
   }
 }
+
+
+/* Portfolio Accomplishments and Experience */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.project-accomplishments {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+  margin-top: 18px;
+  margin-bottom: 22px;
+}
+
+.project-accomplishments h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 12px;
+}
+
+.accomplishment-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 15px 0 22px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.accomplishment-list li {
+  margin-bottom: 8px;
+}
+
+.experience-description {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.achievement-card p {
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.achievement-card h3 {
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+section[id] {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: 768px) {
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .contact-buttons {
+    flex-direction: column;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-profile {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+  }
+
+  .profile-frame {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  .profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
